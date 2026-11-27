@@ -1,0 +1,10 @@
+
+{
+  "name": "leader-auto-reply",
+  "version": "1.0.0",
+  "description": "LEADER Telegram auto reply bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
